@@ -6,9 +6,9 @@ I built this skill to turn a photographic idea into a prompt you can paste into 
 
 **[Download for your app](#choose-your-app)** · [Make your first image](docs/midjourney.md) · [Browse 17 frames and prompts](gallery/README.md) · [Read the skill](skills/midjourney-realism/SKILL.md)
 
-[![A woman with wet dark curls smiles over a navy-clad shoulder outside a theatre.](gallery/images/stage-door.jpg)](gallery/closing-night.md#stage-door)
+[![Stage light catches a tear beneath a performer's eye and loose strands of copper hair.](gallery/images/in-the-wings-take-2.jpg)](gallery/closing-night.md#in-the-wings)
 
-*Stage Door* · AI-generated with Midjourney V9 · [See the prompt](gallery/closing-night.md#stage-door)
+*In the Wings, Take 2* · AI-generated with Midjourney V9 · [See the prompt](gallery/closing-night.md#in-the-wings)
 
 ## New in v0.3.0
 
