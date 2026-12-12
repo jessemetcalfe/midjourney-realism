@@ -1,6 +1,24 @@
 # Validation record
 
-Reviewed 12 December 2026 for the first public release.
+Reviewed 12 December 2026. Version 0.2.0 changes how people install the skill. The original image trials and photographic reference guides are unchanged.
+
+## App packages
+
+All variants start from the [portable skill](../skills/midjourney-realism/SKILL.md). The four reference guides are identical across the downloads. In the two self-contained formats they follow the instructions in the same document. App-specific additions concern how to return the prompt, where the host finds the files or what appears in its interface.
+
+| Download | Layout and app behaviour | Verification |
+| --- | --- | --- |
+| Claude | One enclosing skill folder with four reference files. The prompt gets its own copyable block. | Checked ZIP structure and references. |
+| Claude Code | Project folder under `.claude/skills/`. The `argument-hint` field gives a brief cue in command completion. | Parsed frontmatter and checked command folder. |
+| Codex | Original skill under `.agents/skills/` with `agents/openai.yaml`. | Codex CLI 0.177.1 reported exactly one enabled project skill with the expected UI name and no parser errors in an isolated repository. |
+| ChatGPT | One skill folder with a self-contained `SKILL.md` and license. The four file links become section references. | Checked the inline guides and metadata. Uploader availability and accepted formats depend on the workspace. |
+| Gemini app | `SKILL.md` at ZIP root, four Markdown references and `LICENSE.md`. The instructions return a text prompt. | Checked root layout, filenames and size. |
+| Antigravity | Project under `.agents/skills/`. The prompt is delivered in chat without workspace edits. | Checked layout and references. An isolated CLI session required authentication before discovery could be verified. |
+| Gemini CLI | Project under `.gemini/skills/` with guidance for a clean terminal copy. | Checked layout and references. |
+| Plain text | The ChatGPT body and four guides with the license appended. | Checked that all guide text is present and no local reference links remain. |
+| Portable | Seven original text files under `midjourney-realism/`. | Byte-for-byte match to the v0.1.0 download. |
+
+Each ZIP was extracted in a separate test directory. The checks covered filenames, paths, frontmatter, reference content, archive integrity and checksums. Native discovery in Codex is distinct from a live model run. We did not upload the packages to hosted accounts or conduct a cross-model quality comparison. See [installation instructions and provider documentation](../docs/install.md).
 
 ## Image trials
 

@@ -22,6 +22,6 @@ If proposing an image example, include the permission or license permitting repo
 
 The repository's MIT license applies only to material its contributors can license. It does not license Midjourney, external sources, model outputs, reference images, or trademarks. Rights in specific outputs and the model's training provenance remain outside this audit.
 
-The installable archive contains only the skill folder, reference notes, display metadata and license. GitHub displays information about the publishing account and contributors separately.
+The app downloads contain only text instructions, reference material, a license and any relevant app metadata. The repository credits the author. GitHub also displays information about the publishing account and contributors.
 
 See Midjourney’s [Terms of Service](https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service), [Community Guidelines](https://docs.midjourney.com/hc/en-us/articles/32013696484109-Community-Guidelines), and [commercial-use guidance](https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially). These should be checked for the intended use; the skill makes no legal clearance claim.
