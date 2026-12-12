@@ -1,13 +1,13 @@
 # Original prompt examples
 
-These were written for this repository, not copied from social posts. They have not been generated in Midjourney. All people and settings are fictional. Before comparisons, select V9 and clear optional profiles, moodboards, styles, and attachments. Keep any reference deliberately requested by the user and record it instead.
+These are fictional practice prompts. They have not been rendered. Before comparisons, select V9 and clear optional profiles, moodboards, styles, and attachments. Keep any reference deliberately requested by the user and record it instead.
 
-The baseline uses Raw, default stylize, zero chaos, and standard resolution for clarity. These are starting choices, not proven winning settings. Camera language describes a desired appearance.
+The first eight examples use Raw, default stylize, zero chaos and standard resolution. The closer studies also show HD as an option. Check plan usage before choosing a resolution. Camera language describes a desired appearance.
 
 ## 1. Quiet window portrait
 
 ```text
-Photograph of an invented adult ceramicist in their forties, seated beside a workshop window, relaxed expression, waist-up view at eye level. Broad daylight from camera left, gentle room fill on the opposite cheek, a softly visible shelf behind. Focus on the eyes, natural transitions across the face, a clean cotton work shirt with folds at the elbows, restrained neutral colour. --v 9 --raw --s 100 --c 0 --ar 4:5 --sd
+Photograph of a ceramicist in their forties, seated beside a workshop window, relaxed expression, waist-up view at eye level. Broad daylight from camera left, gentle room fill on the opposite cheek, a softly visible shelf behind. The eyes catch the tall window, the light rolls off the cheek into the shadow below the jaw. A clean cotton work shirt creases inside each bent elbow. Restrained neutral colour. --v 9 --raw --s 100 --c 0 --ar 4:5 --sd
 ```
 
 Review facial shape, skin variation, shirt tension, and whether the room remains visibly present. Do not add age marks merely to increase detail.
@@ -23,7 +23,7 @@ Review cylinder geometry, lid alignment, reflections, and base contact. Clean sh
 ## 3. Ordinary candid moment
 
 ```text
-Candid photograph of two invented adult friends at a small bakery table in daytime. One slides a plain paper bag across the table while the other reaches for it, both hands visible and separated. Seated eye-level view, modest wide-angle perspective, soft light from the shopfront, ordinary furnishings visible behind them, natural expressions, balanced colour, moderate depth of field. --v 9 --raw --s 100 --c 0 --ar 3:2 --sd
+Candid photograph of two friends in their thirties at a small bakery table in daytime. One nudges a plain paper bag across the table, creasing the paper under a fingertip. The other reaches for the folded top, a small gap still visible. Seated eye-level view, modest wide-angle perspective, soft light from the shopfront, ordinary furnishings visible behind them, natural expressions, balanced colour, moderate depth of field. --v 9 --raw --s 100 --c 0 --ar 3:2 --sd
 ```
 
 Review the handoff and separation of hands. Compare Thinking only if the interaction keeps failing.
@@ -39,7 +39,7 @@ Review perspective, object count, ground contact, and window/shadow agreement.
 ## 5. Cinematic night still
 
 ```text
-Live-action film still of an invented adult night attendant inside a small ferry-terminal office, pausing over an open notebook. Medium shot through the service window, camera at the attendant's eye level. A warm desk lamp lights the hands and lower face, cool light from the empty concourse provides faint fill, the room corners remain dark but readable. Wool jacket, painted wood counter, restrained colour and plausible reflections in the glass. --v 9 --raw --s 100 --c 0 --ar 16:9 --sd
+Live-action film still of a night attendant inside a small ferry-terminal office, pausing over an open notebook. Medium shot through the service window, camera at the attendant's eye level. A warm desk lamp lights the hands and lower face, cool light from the empty concourse provides faint fill, the room corners remain dark but readable. Wool jacket, painted wood counter, restrained colour and plausible reflections in the glass. --v 9 --raw --s 100 --c 0 --ar 16:9 --sd
 ```
 
 Review whether both light sources explain the visible face, reflections, and hands. Darkness is a creative choice here, not a general realism rule.
@@ -63,17 +63,65 @@ Review repeated slices, plate ellipses, glass thickness, reflections, and contac
 ## 8. Spatial instructions and text
 
 ```text
-Photograph of a small community workshop in daylight. Two invented adults stand behind one table. The person on the left holds a blue notebook against their chest; the person on the right rests one hand on a closed red toolbox. A plain wall sign above them reads "OPEN WORKSHOP". Waist-up eye-level view, soft light from camera right, both faces and all required objects in focus, natural work clothes and restrained colour. --v 9 --raw --s 100 --c 0 --ar 3:2 --sd
+Photograph of a small community workshop in daylight. Two adults stand behind one table. The person on the left holds a blue notebook against their chest; the person on the right rests one hand on a closed red toolbox. A plain wall sign above them reads "OPEN WORKSHOP". Waist-up eye-level view, soft light from camera right, both faces and all required objects in focus, natural work clothes and restrained colour. --v 9 --raw --s 100 --c 0 --ar 3:2 --sd
 ```
 
 Check counts, left/right assignment, hand placement, and every letter. A separate comparison may append `--thinking` while leaving everything else fixed.
 
-## Edit instruction: reduce one rendering defect
-
-Use only when the supplied portrait actually has the described defect. Attach that portrait as **Edit with prompt**, not inspiration. The output uses the documented editing route; do not append a native-V9 claim.
+## 9. A restrained smile
 
 ```text
-Reduce the waxy rendering on the cheek and forehead. Keep the same person, apparent age, expression, facial proportions, hair, clothes, framing, background, and light direction. Preserve naturally smooth skin areas and the existing makeup. Keep the current colour and exposure. --raw
+Tight vertical photograph of a woman in her sixties with deep brown skin and short silver coils, holding back a smile with her lips closed. Her near eye catches the tall window at camera left. Fine pores beside the nose give way to a softer sheen high on her cheek. The cheek lifts into a few shallow folds under the eye. Short silver hairs break the outline at her temple. Soft light reflected off a pale wall preserves the colour of the far cheek. --ar 4:5 --v 9 --raw --s 45 --c 0 --hd
+```
+
+Check that the lips stay closed and the change in texture follows the face. A smooth area is allowed.
+
+## 10. An eye with intentional polish
+
+```text
+Macro beauty photograph of one dark brown eye between a sliver of eyebrow and the top of the cheek. A blue wing of liner over smooth satin makeup. Softbox reflected high on the cornea, small uneven gaps between lash roots, a thread of moisture along the lower lid. Sharp at the iris, falling soft toward the brow. --ar 3:2 --v 9 --raw --s 50 --c 0 --hd
+```
+
+Keep the satin finish. Check where the lashes meet the lid and whether the reflected light agrees with the source.
+
+## 11. A laugh in motion
+
+```text
+An unposed close phone photograph of a man laughing on a ferry deck, turned slightly towards his friend. The raised cheek narrows his near eye. A little daylight catches the uneven lower edges of his upper teeth and falls away inside his mouth. Fine beard hairs turn at the jaw, the corner of his scarf blurs in the wind. Bright cloud cover, natural exposure, a low rail and open water visible behind him. --ar 3:4 --v 9 --raw --s 40 --c 0 --hd
+```
+
+Check that the smile, teeth and eyes belong to the same instant. The scarf may move faster than the face.
+
+## 12. A working hand
+
+```text
+Close phone photograph of a ceramicist shaping a damp clay cup under a wide workshop window. The right thumb presses the rim from inside, the index finger steadying the same point outside. A thin ridge of slip gathers beside the thumbnail where the pad flattens. The rim continues behind the fingers. Hands and cup sharp with shelves of bowls still legible beyond. --ar 4:5 --v 9 --raw --s 50 --c 0 --hd
+```
+
+Trace the rim behind both fingers. Reject a convincing nail on a disconnected digit.
+
+## 13. A wide pan
+
+```text
+Wide side view of an adult cyclist crossing a long sea wall from left to right, small in the frame with open space ahead. The camera pans with the rider. The yellow jacket and bicycle frame remain distinct against horizontal streaks of grey water. The jacket hem lifts behind the saddle, wheel spokes blur, both tyres touch the stone. Flat morning light. --ar 16:9 --v 9 --raw --s 50 --c 0 --sd
+```
+
+The contact points, rider silhouette and direction of movement matter at this distance. Leave facial microtexture out.
+
+## 14. Clear glass and bright metal
+
+```text
+Square catalogue photograph of a new clear glass carafe half full of water with a polished steel collar on white paper. Straight-on view with the base visible. A vertical white panel forms a broad curved reflection on the collar, a dark card defines the far glass edge. The far edge shifts slightly through the water below the level surface. A soft shadow meets the base. Clean, sharp outline from neck to foot. --ar 1:1 --v 9 --raw --s 50 --c 0 --hd
+```
+
+Check the waterline, rim and ground shadow as a single construction. Keep the clean finish.
+
+## Edit instruction: reduce one rendering defect
+
+Use only when the supplied portrait actually has the described defect. Attach that portrait as **Edit with prompt**, not inspiration. Use the V8.2 Edit Model for this correction to a V9 frame.
+
+```text
+Soften the uniform glare on the cheek and forehead. Let the existing light pick out faint pores beside the nose, fading into the smoother outer cheek. Keep the same person, apparent age, expression, facial proportions, hair, clothes, framing, background, and light direction. Preserve naturally smooth skin areas and the existing makeup. Keep the current colour and exposure. --raw
 ```
 
 Review preservation before surface appeal. If unchanged pixels are required, use a selected region and verify the result instead of trusting the wording alone.

@@ -52,6 +52,18 @@ A live-action chase on a storm-battered breakwater. Wide side view of a striking
 
 Both boots should clear the edge. Check where her weight is going before judging the spray or the fabric.
 
+## Test fine detail
+
+Ask for a change that someone could see at the intended distance.
+
+> Keep her lips closed as the smile starts. I want a tight, softly lit portrait. Show what happens beneath her eyes and where the skin texture changes. Keep the original makeup.
+
+Then try a different distance.
+
+> Now pull back to show the full room. Preserve the expression and give the hands a clear action. Keep the windows and the furniture readable.
+
+The [fine detail guide](../skills/midjourney-realism/references/fine-detail.md) covers lighting, materials, action and repairs. The [practice prompts](../skills/midjourney-realism/references/examples.md#9-a-restrained-smile) show complete examples.
+
 ## Try your own brief
 
 > Use Midjourney Realism. I want a photograph of [subject] doing [action]. The camera is [distance and position]. The light comes from [source]. Keep [important detail] visible. Give me one complete V9 prompt in [aspect ratio], a short settings note and one thing to inspect.

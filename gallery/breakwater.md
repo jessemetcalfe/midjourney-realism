@@ -62,4 +62,4 @@ The moment a man who thought he had lost someone hears their voice. Cinematic cl
 
 [Back to gallery](README.md#breakwater)
 
-[Image use and attribution](../NOTICE.md) · [How we reviewed the results](../research/VALIDATION.md)
+[Image use and attribution](../NOTICE.md) · [About this selection](../docs/checks.md#gallery)

@@ -118,4 +118,4 @@ The outer corner of a laughing eye and temple of a beautiful 61-year-old Black w
 
 [Back to gallery](README.md#available-light)
 
-[Image use and attribution](../NOTICE.md) · [How we reviewed the results](../research/VALIDATION.md)
+[Image use and attribution](../NOTICE.md) · [About this selection](../docs/checks.md#gallery)

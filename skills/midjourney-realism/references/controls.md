@@ -1,38 +1,30 @@
 # Controls and compatibility
 
-Verified from official documentation on 11 December 2026. Prefer the current version-specific release and compatibility page over an older generic tutorial. Recheck if the requested model or interface differs. The general photographic workflow remains useful offline, but changed controls must not be described as freshly verified.
-
 ## V9 boundaries
 
-[Version documentation](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) identifies V9 as the default from 9 December 2026. It supports Raw, stylize, chaos, seeds, style references, inspiration images, personalization, moodboards, HD, and Thinking. It does not support Quality, Omni Reference/Omni Weight, text multi-prompts, or Turbo. Do not append `--q`, `--oref`, `--ow`, `--cref`, `--cw`, `--turbo`, or text `::` weights to a V9 recipe. Character Reference is an older workflow replaced by the [Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model).
-
-Use `--v 9` to make the intended generator explicit. Niji is a separate model family; do not substitute it for photographic V9 work without a reason.
+Use `--v 9` for new V9 images. Keep Niji and older model settings separate. Leave out `--q`, `--oref`, `--ow`, `--cref`, `--cw`, `--turbo` and text weights using `::`. If a user supplied one, explain the change briefly. For a request to keep a particular subject, consider an edit. For a quality request, decide which part of the image needs to be resolved and choose a suitable resolution.
 
 ## Working controls
 
-| Control | Documented function | Practical use, not a proven optimum |
-|---|---|---|
-| `--raw` | Reduces automatic aesthetic interpretation; simple prompts can become more photo-like. [Raw](https://docs.midjourney.com/hc/en-us/articles/32634113811853-Raw) | Compare against Standard; it does not make every image realistic. |
-| `--s N` | Stylize range 0–1000, default 100. Lower is more literal; higher allows more artistic interpretation. [Stylize](https://docs.midjourney.com/hc/en-us/articles/32196176868109-Stylize) | Start at 100; compare 50 or 0 if an unwanted look dominates. No universal best value is established. |
-| `--c N` | Chaos/Variety range 0–100, default 0. [Chaos](https://docs.midjourney.com/hc/en-us/articles/32099348346765-Chaos-Variety) | Keep 0 during comparisons; increase deliberately for exploration. |
-| `--seed N` | Integer 0–4294967295; controls initial noise. [Seeds](https://docs.midjourney.com/hc/en-us/articles/32604356340877-Seeds) | Record it for comparisons. Changed prompts, settings, models, and service updates can change results. |
-| `--ar W:H` | Sets proportions using whole numbers, not output pixel dimensions. [Aspect ratio](https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio) | Match the composition and delivery format. Do not append decimals. |
-| `--thinking` | V9 can use Thinking during generation. [V9 release](https://www.midjourney.com/updates/version-9) | Try it when a specific relationship or framing request is repeatedly missed. Measure the actual result. |
-| `--hd` / `--sd` | Native higher/standard resolution; the V9 release confirms HD support. [Parameters](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List), [release](https://www.midjourney.com/updates/version-9) | Choose explicitly for comparisons. Words like "high resolution" do not select the mode. |
-| `--no item1, item2` | Requests exclusions. Moderation reads each word independently. [No](https://docs.midjourney.com/hc/en-us/articles/32173351982093-No) | Use a short list of unwanted elements. Avoid multiword phrases that can exclude wanted things, such as "extra fingers" or "modern clothing." Describe wanted anatomy/clothing positively. |
+| Control | What it changes | Where to start |
+| --- | --- | --- |
+| `--raw` | Reduces automatic styling | Try it when the prompt already gives clear photographic direction. Compare with Standard to judge the trade-off. |
+| `--s N` | Stylize, 0–1000, default 100 | Lower values favour a literal interpretation. Compare 100 with 50 if the look is taking over. Keep intentional styling. |
+| `--c N` | Variety across candidates, 0–100, default 0 | Use 0 for comparisons. Raise it when exploring compositions. |
+| `--seed N` | Starting noise, integer 0–4294967295 | Match it within a comparison. A seed cannot guarantee identical pixels or the same person. |
+| `--ar W:H` | Frame proportions in positive whole numbers | A 4:5 portrait can be a close-up or a distant full figure. Describe framing separately. The longer side can be up to 14 times the shorter one in SD or 4 times in HD. |
+| `--thinking` | Extra interpretation of the request | Try it for a missed spatial relationship. Recheck object count and placement. |
+| `--sd` or `--hd` | Standard or higher generation resolution | Pick one. Hold it fixed for comparisons. Writing “8K” does not select a resolution. |
+| `--no item1, item2` | Excludes unwanted elements | Keep the list short. Each word may be read separately. Avoid excluding “extra fingers” when the hands need to show. Describe the grip. |
 
-The V9 page lists a maximum ratio of 14:1, or 4:1 for HD. Prefer ordinary photographic ratios unless the task needs an extreme format. The new 4K upscale replaces the older Subtle/Creative pair. Inspect the saved file for actual dimensions; do not assume every ratio has a 4096-pixel long edge. [Version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)
-
-Put text first and parameters last, separated with normal spaces. Use `--`, not an em dash copied from a social post. Avoid punctuation after numeric parameter values. Comma-separated exclusions are a documented exception. [Parameter syntax](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List)
+For a first comparison of a vertical shot, try `--ar 4:5 --v 9 --raw --s 100 --c 0 --sd`. Change one choice at a time. If the user asks for 6:1 in HD, explain the limit. Offer SD to keep the shape, or 4:1 to stay in HD. Do not silently crop or stretch the composition.
 
 ## Text and settings
 
-Enclose intended lettering in double quotes and describe its placement. Inspect every character rather than assuming text improvements guarantee correct labels. [Text generation](https://docs.midjourney.com/hc/en-us/articles/32502277092109-Text-Generation)
+Put the description first. Use ordinary spaces and a pair of ASCII hyphens before each parameter. Keep punctuation off the last value. Check the 4,096-character V9 ceiling and any shorter user limit, including the flags. Remove filler before cutting the action, framing, focal detail or requested settings. Avoid repeat flags and permutation braces for a single job.
 
-Profile selection, moodboards, and style settings can persist in the interface. Record what was active. Stylize also changes personalization/moodboard influence, so a stylize comparison with a profile is not a pure base-model comparison. [Personalization](https://docs.midjourney.com/hc/en-us/articles/32433330574221-Personalization), [Moodboards](https://docs.midjourney.com/hc/en-us/articles/39193335040013-Moodboards)
+Put required lettering in double quotes. Describe its surface, size and position. Inspect every character in the result. For exact branding, keep the approved artwork separate.
 
-Thinking, resolution, upscaling, and speed modes can affect usage. Check current displayed usage and the [GPU-time documentation](https://docs.midjourney.com/hc/en-us/articles/32016412137741-GPU-Speed-Fast-Relax-Turbo) before running batches. Do not import V8.2 Thinking-rerun costs as a guaranteed V9 price.
+Check active profiles, moodboards, styles, resolution and saved suffixes. A profile can persist even if its code is absent from the prompt. Stylize can change its influence too. Record the settings for each comparison without sharing private codes.
 
-## Known documentation transition
-
-The generic [Upscalers](https://docs.midjourney.com/hc/en-us/articles/32804058614669-Upscalers) page still describes V8.2 and its older choices. The [Quality](https://docs.midjourney.com/hc/en-us/articles/32176522101773-Quality) page explains V7 values. Neither overrides V9 compatibility. Generic seed guidance is cautious even though the V9 chart advertises high repeatability; this skill promises neither pixel identity nor cross-version repeatability.
+Check the displayed usage before choosing Thinking, HD, a speed mode, a batch or an upscale. For a larger version, try Upscale (4K) on an accepted frame and check the saved dimensions. Compare the original and upscale at the same display size, then at native size around eyes, fine edges and text.

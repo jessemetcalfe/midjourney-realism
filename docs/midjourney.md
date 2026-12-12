@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Install](install.md) · [More examples](examples.md)
 
-You will use two windows. Your assistant writes the brief. [Midjourney Create](https://www.midjourney.com/imagine) generates the image when you submit the brief there. The skill does not need a Midjourney login or an API key.
+I keep two windows open. My assistant writes the prompt in one. I paste it into Midjourney Create in the other and choose when to generate. Keep your login and payment details out of the chat.
 
 ## 1. Describe the moment to your assistant
 
@@ -22,10 +22,10 @@ The first sentence sets the moment. The edges of the picture tell Midjourney how
 
 ## 3. Set up the Create page
 
-1. Sign in to [Midjourney Create](https://www.midjourney.com/imagine) and choose **Image**. Check your available plan and [generation time](https://docs.midjourney.com/hc/en-us/articles/32016412137741-GPU-Speed-Fast-Relax-Turbo) before submitting. HD and upscaling can use more time.
+1. Sign in to Midjourney Create and choose **Image**. Check your available plan and generation time before submitting. HD and upscaling can use more time.
 2. For this example clear optional attachments, styles, moodboards and personalization. Check for saved custom settings or suffixes. The example uses text alone.
 3. Paste the full prompt into the **Imagine bar**, including the parameters at the end. Leave out the code fences, your request and the assistant’s notes.
-4. Check the displayed version, ratio and resolution. Press **Enter** or the send icon once. Wait for the four candidates to finish. See the [official getting started guide](https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide).
+4. Check the displayed version, ratio and resolution. Press **Enter** or the send icon once. Wait for the four candidates to finish.
 
 | Part of this prompt | Why it is there |
 | --- | --- |
@@ -36,7 +36,7 @@ The first sentence sets the moment. The edges of the picture tell Midjourney how
 | `--c 0` | Keeps the variety control low. Separate runs still differ. |
 | `--hd` | Requests HD generation. For an SD experiment replace this flag with `--sd`. |
 
-Use the [V9 control notes](../skills/midjourney-realism/references/controls.md) and the [version chart](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) if Midjourney rejects a parameter.
+Use the [V9 control notes](../skills/midjourney-realism/references/controls.md) if Midjourney rejects a parameter. Check for a conflicting preset or a second copy of the same flag.
 
 ## 4. Choose a frame
 
@@ -48,7 +48,7 @@ If you like a frame, save the original. Open it and choose **Upscale (4K)** if y
 
 > Keep the same subject, gesture, light, ratio and V9 settings. The background is too blurred. Change only the background direction so the beach and waterline are easy to recognise. Return the complete revised prompt.
 
-This is a new generation and can change the person or composition. For a specific correction to an existing image, tell the assistant that it is an edit and provide an image you have permission to use. Distinguish **Edit with prompt** from **Use for inspiration**. V9 image edits currently use the V8.2 Edit Model. See [references and edits](../skills/midjourney-realism/references/references-and-edits.md) and [Midjourney’s version guide](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version).
+This is a new generation and can change the person or composition. For a specific correction to an existing image, tell the assistant that it is an edit and provide an image you have permission to use. Distinguish **Edit with prompt** from **Use for inspiration**. V9 image edits currently use the V8.2 Edit Model. See [references and edits](../skills/midjourney-realism/references/references-and-edits.md).
 
 ## Quick fixes
 

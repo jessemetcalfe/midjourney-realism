@@ -1,6 +1,6 @@
 # Photographic direction
 
-These are original working heuristics from photographic reasoning, not vendor-documented controls or measured V9 performance claims. Use only the parts relevant to the requested image.
+Start with where the camera could be. Work out what the light reaches and what the picture leaves hidden. Use the following choices only where they help the brief.
 
 ## Build a coherent capture
 

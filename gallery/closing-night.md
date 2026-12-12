@@ -63,4 +63,4 @@ Cinematic insert shot from the last performance in a small seaside theatre. An e
 
 [Back to gallery](README.md#closing-night)
 
-[Image use and attribution](../NOTICE.md) · [How we reviewed the results](../research/VALIDATION.md)
+[Image use and attribution](../NOTICE.md) · [About this selection](../docs/checks.md#gallery)
