@@ -1,0 +1,4 @@
+interface:
+  display_name: "Midjourney Realism"
+  short_description: "Write and review photographic Midjourney prompts"
+  default_prompt: "Use $midjourney-realism to turn my brief into a photographic prompt with clear settings and a focused review plan."
